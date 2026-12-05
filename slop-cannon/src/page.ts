@@ -105,7 +105,7 @@ ${HEAD}
         <textarea id="say" rows="1" maxlength="200" placeholder="What mundane thing happened?"></textarea>
         <button class="send" type="submit" aria-label="Make slop">↑</button>
       </form>
-      <p class="disc">Slop Cannon can make mistakes. That's the point. No AI inside. Not affiliated with OpenAI, Anthropic, Google, xAI or Buffer. <a href="/privacy">Privacy</a></p>
+      <p class="disc">Slop Cannon can make mistakes. That's the point. No AI inside. Not affiliated with OpenAI, Anthropic, Google, xAI or Buffer. <a href="/privacy">Privacy</a> · <a href="https://lbeebe.com/?utm_source=slopcannon&amp;utm_medium=project&amp;utm_campaign=buffer-commit">Built by L. Beebe · AI training &amp; implementation</a></p>
     </div>
   </div>
 </div>

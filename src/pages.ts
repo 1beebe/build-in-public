@@ -452,7 +452,7 @@ ${NAV}
 <footer class="foot">
   <div class="wrap">
     <div class="mark-big"><svg viewBox="3 3 26 26.2" aria-hidden="true"><path d="M16 3C8.8 3 3 8.4 3 15.1c0 3.6 1.7 6.8 4.4 9L6.2 29l5.6-2.8c1.3.4 2.7.6 4.2.6 7.2 0 13-5.4 13-12.1S23.2 3 16 3Z" fill="#f6e016"/><circle cx="16" cy="15" r="4.2" fill="#d7361f"/></svg><p class="nm" aria-hidden="true">The Interviewer</p></div>
-    <div class="links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/build-flow">Where AI is used</a><a href="https://github.com/1beebe/build-in-public/tree/main/plugin">The plugin</a><a href="https://github.com/1beebe/build-in-public">Star it on GitHub</a><button type="button" data-feedback-open>Feedback</button></div>
+    <div class="links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/build-flow">Where AI is used</a><a href="https://github.com/1beebe/build-in-public/tree/main/plugin">The plugin</a><a href="https://github.com/1beebe/build-in-public">Star it on GitHub</a><a href="https://lbeebe.com/?utm_source=interviewer&amp;utm_medium=project&amp;utm_campaign=buffer-commit">Built by L. Beebe · AI training &amp; implementation</a><button type="button" data-feedback-open>Feedback</button></div>
     <div class="last"><p>Built in public for Buffer Commit by Ligaya Beebe. Not made by or affiliated with Buffer.</p><a class="btn" href="/connect">Connect with Buffer</a></div>
   </div>
 </footer>`,
