@@ -89,3 +89,7 @@ npm run dev     # local, needs a .dev.vars file with the secrets below
 - A weekly check-in: an optional reminder to do an interview each week, picking up from what shipped since the last one.
 - A come-back reminder: an optional calendar invite on the done screen (an .ics file linking back to the app), with email reminders as a later option.
 - Search across past answers in the hosted app (the plugin already does this from your own files).
+
+## License
+
+The source is available for noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). You can run your own copy, learn from it and change it for noncommercial purposes. Commercial use needs written permission from Ligaya Beebe: ask at [lbeebe.com](https://lbeebe.com). See [NOTICE.md](NOTICE.md) for the credit line and for other people's work in this repo.
